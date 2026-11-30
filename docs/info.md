@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+There are 2 switches that represent people entering or going out of the ellevator. When the counter gets to the maximum number (in this case5) it lights up a LED representing that it is full, if it passes over the max number of people (6 or 7) it lights up a LED representing an alarm and it stops the "ellevator" represented by the last LED.
 
 ## How to test
 
-Explain how to use your project
+Configure the switches to 0 or 1 depending on if you want it to represent going in or out of the ellevator and press the clk button and appreciate what happens.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Buttons, Switches, LED or different ways to represent what was said before.
